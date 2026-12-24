@@ -1,20 +1,29 @@
-# Protein-surface provenance diagnostics
+# What Does a Protein Surface Add? Ablations Cannot Tell You
 
-Code and evidence for **“What Does a Protein Surface Add? Ablations Cannot
-Tell You.”** The paper shows that an ordinary surface-versus-no-surface
-ablation conflates four questions: how the channel was constructed, whether
-fixed model weights use it, whether it adds conditional information beyond the
-backbone, and whether it helps a specified finite learner.
+If removing a computed input lowers accuracy, does that mean it supplied
+new information? **The accuracy gap alone cannot answer that question.**
+A different representation of information already available to the model
+can produce the same gap. Even a precisely measured gain therefore does not
+identify its cause.
 
-**Paper:** [ICBINB-BIO workshop submission, 29 August
-2026](paper/what-does-a-protein-surface-add-icbinb-bio-2026.pdf)  
-**Code artifact:** 2 October 2026; BSD-3-Clause for project-authored code and
-documentation.
+The paper separates four questions: where the input came from, whether a
+trained model uses it, whether it adds information beyond the backbone, and
+whether it helps a particular learner. The evidence concerns the systems
+studied, not a universal verdict on surface information.
 
-The linked PDF is the exact submitted workshop version (SHA-256
-`93b0c6624df2a5672c831447cfda0e0c1c32b8ea8c166bd481f69ec04277b08b`).
-It is distinct from later internal research revisions. This public repository
-is a research artifact, not an anonymous reviewer snapshot.
+## Which version is here?
+
+| Record | Scope |
+| --- | --- |
+| [Workshop submission](paper/what-does-a-protein-surface-add-icbinb-bio-2026.pdf) | 26 pages, submitted 29 August 2026. This is the frozen reference for the repository. |
+| Code and evidence | 2 October 2026 release. Covers selected checks and results, not every training run. |
+| Later paper on the project website | 30 pages, same title. Not bundled here. Page numbers and exhibits need not match. |
+
+Use the bundled edition for page references when checking this artifact.
+The [manifest](MANIFEST.sha256) records its SHA-256 digest:
+`93b0c6624df2a5672c831447cfda0e0c1c32b8ea8c166bd481f69ec04277b08b`.
+See [reproduction limits](REPRODUCTION_LIMITS.md) for coverage and
+[third-party notices](THIRD_PARTY_NOTICES.md) for attribution and access terms.
 
 ## Quick start
 
@@ -174,13 +183,14 @@ See `REPRODUCTION_LIMITS.md` for the exact boundary.
 
 ## Citation
 
-Author-bearing citation metadata has not yet been added to this public artifact.
-Until a public workshop record is available, cite the linked version by its
-title and version: *What Does a Protein Surface Add? Ablations Cannot Tell
-You*, ICBINB: Failure Modes of AI in Biology workshop submission at NeurIPS
-2026, submitted 29 August 2026.
+For this artifact, cite *What Does a Protein Surface Add? Ablations Cannot
+Tell You*, ICBINB: Failure Modes of AI in Biology workshop submission at
+NeurIPS 2026, 29 August 2026 (26 pages). Include the repository commit
+when referring to code or results. Cite the later edition separately if used.
 
 ## Licence
 
-Project-authored code and documentation are BSD-3-Clause; see `LICENSE`.
-The paper and third-party materials are not relicensed by that code licence.
+The [BSD 3-Clause licence](LICENSE) covers project-authored code and
+documentation. Retain the required notices when redistributing. It does not
+relicense the paper, third-party code, data or model weights. See the
+[third-party notices](THIRD_PARTY_NOTICES.md) for the applicable sources.
